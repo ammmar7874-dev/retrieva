@@ -9,10 +9,8 @@
 
 Ask your documents anything. Retrieva chunks, indexes and retrieves the exact
 passages, then answers with amber citation chips you can click to inspect the
-evidence. Designed as a research library / reading room: parchment, deep
-ink-teal, highlighter-pen citations, index-card documents, margin notes.
-
-**Demo login:** `demo@retrieva.app` / `demo1234` (any input works)
+evidence. Designed as a Swiss archival index: paper, ink and signal-red,
+mono index numbers, and highlighter-pen citations.
 
 ## Honest scope
 
@@ -101,5 +99,3 @@ model-alias errors server-side; the app detects this and falls back honestly.
 ## License
 
 MIT © 2026 Muhammad Ammar Amjad. See [LICENSE](LICENSE).
-
-Pattern inspiration: AnythingLLM (MIT) and RAGFlow (Apache-2.0). Original code; no source copied.
